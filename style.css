@@ -1,0 +1,11 @@
+.grid{
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.red{
+    background-color: red;
+    
+}
